@@ -1,0 +1,15 @@
+L3GD20.c:315:13:L3GD20_GPIO_Init	4	static
+L3GD20.c:389:13:L3GD20_EXTI_Init	4	static
+L3GD20.c:414:13:L3GD20_SPI5_Init	4	static
+L3GD20.c:463:13:L3GD20_TX_DMA_Init	4	static
+L3GD20.c:522:13:L3GD20_RX_DMA_Init	4	static
+L3GD20.c:580:13:L3GD20_Write	16	static
+L3GD20.c:615:13:L3GD20_Read	16	static
+L3GD20.c:650:13:Transmit	16	static
+L3GD20.c:687:13:Receive	16	static
+L3GD20.c:733:6:L3GD20_Init	8	static
+L3GD20.c:770:6:L3GD20_Main	120	static
+L3GD20.c:1036:6:EXTI1_MEMS_INT1_Callback	4	static
+L3GD20.c:1048:6:EXTI2_MEMS_INT2_Callback	4	static
+L3GD20.c:1060:6:SPI5_TX_DMA_IRQ_Callback	4	static
+L3GD20.c:1081:6:SPI5_RX_DMA_IRQ_Callback	4	static
